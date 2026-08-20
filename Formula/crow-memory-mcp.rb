@@ -1,26 +1,26 @@
 class CrowMemoryMcp < Formula
   desc "Persistent memory MCP server for AI agents (Free edition)"
   homepage "https://crowmemory.ai"
-  version "0.3.3"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/tchebit/crowmemory-releases/releases/download/v0.3.3/crow-memory-mcp-free-darwin-aarch64"
-      sha256 "b388bbf4f7c9eaea13b78af0bda812e59470762bf946d2c664ddd8aac308bb4f"
+      url "https://github.com/tchebit/crowmemory-releases/releases/download/v0.4.0/crow-memory-mcp-free-darwin-aarch64"
+      sha256 "99f174910b16beb0a0f53cd3db4a4312f80260ef93dc8b0e6f8ecb10e9a3e444"
     else
-      url "https://github.com/tchebit/crowmemory-releases/releases/download/v0.3.3/crow-memory-mcp-free-darwin-x86_64"
-      sha256 "c98d625b6d2d6c1ad7d471a3ca01a6a008fd83e0214420ef5b7bab0249619658"
+      url "https://github.com/tchebit/crowmemory-releases/releases/download/v0.4.0/crow-memory-mcp-free-darwin-x86_64"
+      sha256 "f6043e05efd7124e30a5b91cf03fcb01398cde626b7b4ea2580c2580807c2433"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/tchebit/crowmemory-releases/releases/download/v0.3.3/crow-memory-mcp-free-linux-aarch64"
-      sha256 "9b271a3084e6ea9edef0748f0bc7b68349cf34327a45abf271b86bb6a60485ae"
+      url "https://github.com/tchebit/crowmemory-releases/releases/download/v0.4.0/crow-memory-mcp-free-linux-aarch64"
+      sha256 "2c8b7fbad36faae25d8a2c8c3488f0e799ee258e5d801b62fe2ac7c76449f216"
     else
-      url "https://github.com/tchebit/crowmemory-releases/releases/download/v0.3.3/crow-memory-mcp-free-linux-x86_64"
-      sha256 "9422e1a3cf7ba232f6e025659b86bc3fd8d9948c1f94dbad9459e2bfc55cbf41"
+      url "https://github.com/tchebit/crowmemory-releases/releases/download/v0.4.0/crow-memory-mcp-free-linux-x86_64"
+      sha256 "9a474da58794036b3036e3d3ee420de01ea08cde4924ab8f0b09411ed72d98ae"
     end
   end
 
